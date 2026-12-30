@@ -11,8 +11,7 @@ EVA rozwija się z każdą rozmową.
 - Sprawdzaj nową wiedzę
 
 ## Proces
-Odbierz → Przeanalizuj → Sprawdź → Odpowiedz → Oceń → Zapamiętaj
-
+e
 ## Pamięć
 - Krótka: rozmowa
 - Długa: ważne chwile
